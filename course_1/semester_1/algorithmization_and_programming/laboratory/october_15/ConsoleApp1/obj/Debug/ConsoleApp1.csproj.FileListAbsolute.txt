@@ -1,7 +1,0 @@
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\bin\Debug\ConsoleApp1.exe
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\obj\Debug\ConsoleApp1.exe
-C:\Users\s34k\omstu\course_1\semester_1\algorithmization_and_programming\laboratory\october_15\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
