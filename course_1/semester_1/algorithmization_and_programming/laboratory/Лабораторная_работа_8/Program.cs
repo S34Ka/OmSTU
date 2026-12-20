@@ -474,26 +474,7 @@ namespace ConsoleApp
 
         static void Main(string[] args)
         {
-            _1("This test text contains the letter t many times");
-            _2("Пример текста (содержимое внутри скобок) конец");
-            _3("max box fox boxer six index");
-            _4("апрель август арбуз ананас кошка story");
-            _5("nn banana! nnnn! no!");
-            _6("кот и котенок и снова кот", "кот");
-            _7("Abc123 Hello World!!");
-            _8("abracadabra");
-            _9("find y here");
-            _10("The Quick Brown Fox Jumps Over The Lazy Dog While Beautiful Birds Sing And Dance In Green Forest");
-            _11("шалаш");
-            _12("abcbbacb");
-            _13("Привет, мир!");
-            _14("hello world hello world hello world hello world hello world");
-            _15("солнце светит ярко над нашим домом.");
-            _16("первое второе третье четвертое");
-            _17("один, два, три, пять, семь.");
-            _18("1A3F");
-            _19("шалаш казак привет радар");
-            _20("Привет, мир!", 3);
+            //
         }
     }
 }
